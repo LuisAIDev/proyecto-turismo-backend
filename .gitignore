@@ -1,0 +1,11 @@
+# Dependencias (esta es la más importante)
+node_modules/
+
+# Variables de entorno (seguridad de tus contraseñas)
+.env
+
+# Archivos de sistema y logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
